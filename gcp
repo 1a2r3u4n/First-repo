@@ -1,0 +1,5 @@
+Validation plan:
+uname -a
+uptime
+df -h
+systemctl --pass
