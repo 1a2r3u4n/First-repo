@@ -1,0 +1,3 @@
+Rollback plan:
+
+If patching causes issues, follow the approved rollback procedure, such as booting the previous kernel where supported, or restoring the server from its recovery point.
