@@ -1,0 +1,12 @@
+1. Take server backup or confirm recovery point.
+2. Check current OS and kernel version.
+3. Check filesystem utilization.
+4. Apply approved patches.
+5. Reboot if required and approved.
+6. Verify server availability and services.
+Validation plan:
+uname -r
+uptime
+df -h
+systemctl --failed
+
