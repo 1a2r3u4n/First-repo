@@ -1,7 +1,0 @@
-Validation plan:
-uname -r
-uptime
-df -h
-systemctl --failed
-a+3
-a+4
